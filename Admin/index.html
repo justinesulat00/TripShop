@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin dashboard | TripShop</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem; color: #242424; font: 1rem Arial, sans-serif; background: #f3f4f6; }
+    main { max-width: 70rem; margin: auto; }
+    header, section { margin-bottom: 1.5rem; padding: 1.5rem; border-radius: .75rem; background: white; box-shadow: 0 2px 8px #00000014; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+    h1, h2 { margin-top: 0; }
+    form { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem; }
+    label { display: grid; gap: .35rem; }
+    input, textarea, button { padding: .7rem; font: inherit; }
+    textarea { min-height: 5rem; resize: vertical; }
+    button { cursor: pointer; }
+    .wide { grid-column: 1 / -1; }
+    .product, .order, .user { padding: 1rem 0; border-top: 1px solid #ddd; }
+    .product-actions { display: flex; gap: .5rem; }
+    .status { min-height: 1.5rem; color: #a00000; }
+    @media (max-width: 480px) { body { padding: .75rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>TripShop Admin</h1>
+        <p id="admin-name">Loading account…</p>
+      </div>
+      <div>
+        <a href="/">View store</a>
+        <form action="/api/auth/logout" method="post" style="display:inline">
+          <button type="submit" data-authenticated-only hidden>Sign out</button>
+        </form>
+      </div>
+    </header>
+
+    <p class="status" id="admin-status" role="status" aria-live="polite"></p>
+
+    <section>
+      <h2>Manage products</h2>
+      <form id="product-form">
+        <input id="product-id" type="hidden">
+        <label>Product ID
+          <input id="product-id-input" required pattern="[A-Za-z0-9_-]{1,64}">
+        </label>
+        <label>Name
+          <input id="product-name" required maxlength="120">
+        </label>
+        <label>Price (PHP)
+          <input id="product-price" type="number" min="0" max="1000000" step="0.01" required>
+        </label>
+        <label>Image path (under scr/)
+          <input id="product-image" placeholder="scr/download.avif" required>
+        </label>
+        <label>Category
+          <input id="product-category" maxlength="80">
+        </label>
+        <label class="wide">Description
+          <textarea id="product-description" maxlength="3000"></textarea>
+        </label>
+        <div class="wide">
+          <button type="submit" id="product-submit">Add product</button>
+          <button type="button" id="product-cancel" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <div id="product-list"></div>
+    </section>
+
+    <section>
+      <h2>Orders</h2>
+      <div id="order-list"></div>
+    </section>
+
+    <section>
+      <h2>Users</h2>
+      <div id="user-list"></div>
+    </section>
+  </main>
+  <script src="/Admin/admin.js"></script>
+  <script src="/auth-ui.js"></script>
+</body>
+</html>

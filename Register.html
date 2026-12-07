@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account | TripShop</title>
+  <link rel="stylesheet" href="loginpg.css">
+</head>
+<body>
+  <main>
+    <section class="container">
+      <h1>TripShop</h1>
+      <form class="inputs" action="/api/auth/register" method="post" data-auth-form>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" minlength="3" maxlength="32" autocomplete="username" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+        <label for="password">Password (at least 12 characters)</label>
+        <input id="password" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+        <p class="form-error" role="alert" aria-live="polite"></p>
+        <button type="submit">Create client account</button>
+      </form>
+      <a class="forg" href="login.html">Already have an account? Sign in</a>
+      <a class="forg" href="index.html">Continue shopping</a>
+    </section>
+  </main>
+  <script src="auth-ui.js"></script>
+</body>
+</html>

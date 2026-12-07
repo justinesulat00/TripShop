@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  color: #242424;
+  font: 16px Arial, sans-serif;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.5rem;
+  place-items: center;
+  background: linear-gradient(145deg, #f1f3f5, #c8cdd3);
+}
+
+main {
+  width: 100%;
+  max-width: 28rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 28rem;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  border: 1px solid #d2d5d9;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 1rem 2.5rem #20252b26;
+  text-align: left;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  color: #242424;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.inputs {
+  display: grid;
+  gap: 0.6rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.inputs label {
+  margin-top: 0.25rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  min-height: 2.8rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #aeb4bb;
+  border-radius: 0.6rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+input:focus-visible {
+  border-color: #363b42;
+  outline: 3px solid #363b4233;
+  outline-offset: 1px;
+}
+
+.form-error {
+  min-height: 1.25rem;
+  margin: 0.1rem 0;
+  color: #a00000;
+  font-size: 0.9rem;
+}
+
+.inputs button {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: #25292e;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.inputs button:hover {
+  background: #41474e;
+}
+
+.inputs button:focus-visible,
+.forg:focus-visible {
+  outline: 3px solid #363b4280;
+  outline-offset: 3px;
+}
+
+.inputs button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.links {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+.forg {
+  display: block;
+  margin-top: 0.9rem;
+  color: #30363d;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.links .forg {
+  margin-top: 0;
+}
+
+.forg:hover {
+  color: #656d76;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  .container {
+    border-radius: 1rem;
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  tripshop:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3000
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:3000}
+      SESSION_SECRET: ${SESSION_SECRET}
+      SUPABASE_DB_URL: ${SUPABASE_DB_URL}

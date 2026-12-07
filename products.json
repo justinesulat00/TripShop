@@ -1,0 +1,197 @@
+[
+  {
+    "id": "Tshirt",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort, Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt1",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+   {
+    "id": "Tshirt2",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt3",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt4",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (6).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt5",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download.avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },{
+    "id": "Tshirt6",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt7",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+   {
+    "id": "Tshirt8",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt9",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt10",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (6).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt11",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download.avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },{
+    "id": "Tshirt12",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt13",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+   {
+    "id": "Tshirt14",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt15",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt16",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (6).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt17",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download.avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt18",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt19",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+   {
+    "id": "Tshirt20",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt21",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt22",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (6).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt23",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "category":"Tshirt",
+    "image": "scr/download.avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt24",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt25",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+   {
+    "id": "Tshirt26",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  },
+  {
+    "id": "Tshirt27",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Crafted from soft, breathable 100% cotton, this classic crew-neck t-shirt offers a relaxed fit designed for all-day comfort. Its durable double-stitched seams and fade-resistant fabric ensure it holds its shape wash after wash. Whether worn on its own with jeans and shorts or layered under a jacket, its clean silhouette makes it an effortless everyday staple."
+  }
+]

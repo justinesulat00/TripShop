@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client account | TripShop</title>
+  <style>
+    body { margin: 0; padding: 1rem; color: #242424; font: 1rem Arial, sans-serif; background: #f3f4f6; }
+    main { max-width: 45rem; margin: 3rem auto; padding: clamp(1.25rem, 5vw, 3rem); background: white; border-radius: .75rem; box-shadow: 0 2px 8px #00000014; }
+    a, button { margin-right: 1rem; }
+    button { padding: .6rem 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to TripShop</h1>
+    <p id="client-name">Loading account…</p>
+    <p>As a client, you can shop for products, manage your cart, and place orders.</p>
+    <p><a href="/">Browse products</a><a href="/cart.html">View cart</a></p>
+    <form action="/api/auth/logout" method="post" data-authenticated-only hidden>
+      <button type="submit">Sign out</button>
+    </form>
+  </main>
+  <script>
+    fetch("/api/auth/me")
+      .then((response) => {
+        if (!response.ok) throw new Error("Please sign in again.");
+        return response.json();
+      })
+      .then(({ user }) => {
+        document.getElementById("client-name").textContent =
+          `Signed in as ${user.username} (${user.role})`;
+      })
+      .catch(() => {
+        window.location.assign("/login.html?next=%2FClient%2F");
+      });
+  </script>
+  <script src="/auth-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+
+}
+
+html{
+    font-size: 72.8%;
+}
+a{
+    outline: none;
+    flex: 1;
+}
+
+header{
+    padding: 2rem;
+    display: flex;
+    flex: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #fff;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+nav ul{
+    display: flex;
+   
+}
+
+.link-container {
+    display: block;
+    flex-wrap: wrap;
+    font-size: 1.5rem;
+    list-style: none;
+    align-content: center;
+
+}
+
+
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 2rem;
+    margin-right: 1rem;
+    justify-content: center;
+}
+
+.link-container button{
+    display: block;
+    flex-wrap: wrap;
+    list-style: none;
+    align-content: center;
+}
+
+button{
+    padding: 0  1rem 0 1rem;
+    outline: none;
+    border: hidden;
+    background-color: #ffff;
+    font-weight: 500;
+}
+
+
+
+.link-container a{
+    display: block;
+    text-decoration: none;
+}
+
+.link{
+    list-style: none;
+    justify-items: center;
+    align-items: center;
+    padding: 0 .9rem 0 .9rem;
+    background-color: #504f4f65;
+    font-size: 1.4rem; 
+    font-weight: 600; 
+    gap: 1rem;
+}
+.link-container .link{
+    display: none;
+}
+
+.home{
+    color: aliceblue;
+    margin: 1rem;
+}
+.home:hover{
+    color: rgb(26, 26, 26);
+}
+
+
+.link-container:hover .link{
+    display:block;
+    position: absolute;
+}
+
+h2{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: auto;
+    
+}
+
+.logo{
+    margin-right: auto;
+}
+.logoname{
+    font-size: clamp(2.4rem, 5vw, 3rem);
+}
+/*main*/
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(1rem, 3vw, 2.5rem);
+}
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+}
+.check{
+    margin-top: .5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+img{
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    
+}
+
+img:hover{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.41);
+    transition: all .4s ease-in-out;
+    transform: scale(1.1)
+}
+.pname{
+    justify-content: space-between;
+    margin-right: auto;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap:1rem;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.21);
+    margin:0 clamp(1rem, 3vw, 2rem) 3rem;
+    border-radius: 10px;
+    background-color: #ededed;
+}
+/*checkout*/
+.check{
+    justify-content: space-around;
+
+    
+}
+.checkout{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.21);
+    border-radius: 20px;
+    justify-content:center;  
+    align-items: center;
+    margin: 0;
+    padding: .8rem 1rem;
+    text-decoration: none;
+    color: black;
+    transition: 2s;
+}
+
+.checkout:hover{
+    box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.41);
+    transition: all .3s ease-in-out;
+    background-color: #ededed;
+    color: #ffffff;
+    
+}
+
+/*footer*/
+.about{
+    padding: 1rem;
+    justify-content: center;
+    text-align: center;
+}
+
+.foot {
+    display: flex;
+    flex-wrap: wrap;
+    padding:2rem;
+    justify-content:space-around;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(43, 43, 43);
+    
+}
+.footer-container{
+    padding: 1rem;
+}
+
+ul{
+        list-style: none;
+}
+
+h4{
+    font-weight: bold;
+}
+
+li{
+    font-weight: 500;
+}
+
+
+@media (max-width: 600px) {
+    header{
+        justify-content: center;
+        padding: 1.5rem 1rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .logo{
+        margin: 0;
+    }
+
+    .navbar{
+        width: 100%;
+        margin: 0;
+        gap: 1rem;
+    }
+
+    .link-container{
+        font-size: 1.4rem;
+    }
+
+    main{
+        align-items: stretch;
+    }
+
+    .grid{
+        width: 100%;
+        gap: 1.5rem;
+    }
+
+    section{
+        padding: 1.5rem;
+    }
+
+    .foot{
+        gap: 1rem;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 360px) {
+    .navbar{
+        gap: .5rem;
+    }
+
+    .link-container button{
+        padding: .5rem;
+    }
+
+    .card{
+        padding: 1rem;
+    }
+}

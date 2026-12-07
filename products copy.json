@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Tshirt",
+    "name": "Gray Shirt",
+    "image":"scr/download (4).avif",
+    "price": "₱1,299",
+    "desc": "High performance laptop with a 240Hz display."
+  },
+  {
+    "id": "Tshirt",
+    "name": "White Shirt",
+    "image":"scr/download (3).avif",
+    "price": "₱199",
+    "desc": "Noise-canceling over-ear studio headphones."
+  },
+   {
+    "id": "Tshirt",
+    "name": "Black Shirt",
+    "image": "scr/download (2).avif",
+    "price": "₱299",
+    "desc": "Comfortable daily wear sneakers with premium canvas."
+  },
+  {
+    "id": "Tshirt",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (1).avif",
+    "desc": "Genuine leather slim wallet with RFID protection."
+  },
+  {
+    "id": "Tshirt",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download (6).avif",
+    "desc": "Genuine leather slim wallet with RFID protection."
+  },
+  {
+    "id": "Tshirt",
+    "name": "Navy Blue Shirt",
+    "price": "₱1,150",
+    "image": "scr/download.avif",
+    "desc": "Genuine leather slim wallet with RFID protection."
+  }
+]
